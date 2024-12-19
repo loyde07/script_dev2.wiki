@@ -45,7 +45,7 @@ Quand il y avait des erreurs dans le code, comme des problèmes de format de fic
 - Documentation :
 ChatGPT a bien organisé les infos et a proposé des descriptions claires des fonctions et modules.
 
-*Expérience 
+**Expérience** 
 
 Ce que j'ai apprécie :
 
