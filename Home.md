@@ -4,6 +4,7 @@
 
 ### Consolider des fichiers CSV 
 
+**Critères SMART :**
 
 - Spécifique : Fusionner plusieurs fichiers CSV provenant d'un dossier en un seul fichier.
 - Mesurable :  Afficher le nombre de fichiers importés et le nombre de lignes consolidées.
@@ -13,6 +14,8 @@
 
 ### Recherche dans les données
 
+**Critères SMART :**
+
 - Spécifique : L'utilisateur peut rechercher un produit ou une catégorie en fonction d'un terme précis dans l'inventaire 
 - Mesurable : Retourner un DataFrame des produits ou catégories correspondants.
 - Atteignable :  Utilisation de fonctions de recherche basées sur des termes simples avec la bibliothèque pandas.
@@ -20,6 +23,8 @@
 - Temporel : Résultats affichés instantanément après l'exécution de la commande  même avec des fichiers de grande taille.
 
 ### Génération de rapports
+
+**Critères SMART :**
 
 - Spécifique : L'utilisateur peut choisir de générer un rapport par catégorie ou sur les stocks faibles.
 - Mesurable : Retourner un tableau résumant les données sous forme lisible pour l'utilisateur.
