@@ -33,7 +33,8 @@
 - Temporel : Génération d'un rapport CSV 
 
 
-### Rapport sur l'utilisation des outils d'IA
+## Rapport sur l'utilisation des outils d'IA
+
 Outils utilisés :
 ChatGPT, le seul outils utilisé pour mon travail a été ChatGPT 
 
@@ -64,7 +65,7 @@ Ce qui m'a déplu :
 
 - Une autre chose c'était la répétition des mêmes suggestions, même après lui avoir dit que ce qu'il me donnait  ne correspondait pas à ce que je voulais. Par exemple, à chaque fois que je lui demandais d’améliorer une fonctionnalité existante, il proposait systématiquement de réécrire des blocs de code que j'avais déjà corrigés, ce qui me pousse à reformuler mes demandes plusieurs fois pour qu'il arrête de répéter les mêmes solutions.
 
-### Démonstration via une vidéo : 
+## Démonstration via une vidéo : 
 
 https://github.com/user-attachments/assets/1ec25901-03cf-48e3-9352-858b83d52d2f
 
