@@ -32,9 +32,9 @@
 Outils utilisés :
 ChatGPT, le seul outils utilisé pour mon travail a été ChatGPT 
 
-* Mon objectif : Utiliser ChatGPT pour améliorer mon code, corriger des erreurs et optimiser les performances du programme.
+**Mon objectif** : Utiliser ChatGPT pour améliorer mon code, corriger des erreurs et optimiser les performances du programme.
 
-* Comment j'ai utilisé ChatGPT : 
+**Comment j'ai utilisé ChatGPT :** 
 
 - Optimisation du code :
 J'ai demandé à ChatGPT de m'aider à rendre le code plus propre et plus rapide, surtout pour la fusion des fichiers CSV et la gestion des rapports. Il m'a proposé des solutions plus efficaces avec pandas.
