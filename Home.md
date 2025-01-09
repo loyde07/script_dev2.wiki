@@ -27,6 +27,10 @@ Deux types de rapports sont disponibles :
 •	Un rapport par catégorie.
 •	Un rapport sur les produits ayant un stock faible
 
+Dans le rapport par catégorie, les données consolidées sont regroupées par la colonne "category" et une somme des quantités pour chaque catégorie est calculée et affichée sous forme de tableau lisible.
+Dans le rapport sur les stocks faibles, l'utilisateur spécifie un seuil de stock (via l'option --low_stock "seuil"
+o	Tous les produits dont la quantité est inférieure au seuil sont extraits et affichés sous forme de tableau.
+
 
 
 ## Rapport sur l'utilisation des outils d'IA
