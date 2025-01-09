@@ -2,35 +2,27 @@
 
 ## Fonctionnalités du Programme 
 
-### Consolider des fichiers CSV 
+### Importation et consolidation des fichiers CSV
 
-**Critères SMART :**
+Le programme permet de regrouper/consolider plusieurs fichiers CSV situés dans un dossier donné en un fichier unique centralisant ainsi toutes les données nécessaires pour l'inventaire.
+L'utilisateur fournit un chemin vers un dossier contenant des fichiers CSV à traiter en ligne de commande (via la commande import_data).
+Les fichiers sont immédiatement consolidés après l'exécution de la commande et sont sauvegardés dans un fichier nommé "consolidated_data.csv".
+Cette fonctionnalité facilite la gestion centralisée des stocks en consolidant toutes les données en un fichier unique, prêt à être analysé ou utilisé pour des recherches et des rapports.
 
-- Spécifique : Fusionner plusieurs fichiers CSV provenant d'un dossier en un seul fichier.
-- Mesurable :  Afficher le nombre de fichiers importés et le nombre de lignes consolidées.
-- Atteignable :  L'utilisateur peut fournir un chemin de dossier contenant les fichiers CSV à traiter.
-- Pertinent : Facilite la gestion centralisée des stocks de produits.
-- Temporel : Le processus de consolidation s'exécute rapidement après l'exécution de la commande.
 
-### Recherche dans les données
+### Recherche des données (de produits ou catégorie) 
 
-**Critères SMART :**
-
-- Spécifique : L'utilisateur peut rechercher un produit ou une catégorie en fonction d'un terme précis dans l'inventaire 
-- Mesurable : Retourner un DataFrame des produits ou catégories correspondants.
-- Atteignable :  Utilisation de fonctions de recherche basées sur des termes simples avec la bibliothèque pandas.
-- Pertinent : Offre une vision claire et rapide de l'inventaire.
-- Temporel : Résultats affichés instantanément après l'exécution de la commande  même avec des fichiers de grande taille.
+La recherche permet à l'utilisateur d'extraire des informations spécifiques à partir du fichier consolidé, comme un produit ou une catégorie, en fonction d'un terme de recherche. 
+L'utilisateur peut rechercher un terme précis (par exemple, un produit ou une catégorie) en ligne de commande (via la commande search). 
+Les résultats, retournés sous forme d'un tableau de données contenant les lignes correspondantes, sont affichés à l'utilisateur.
+Elles sont affichés immédiatement après l'exécution de la recherche.
 
 ### Génération de rapports
 
-**Critères SMART :**
+La génération de rapports permet à l'utilisateur d'obtenir des résumés des données sous différents formats pour une analyse rapide. Deux types de rapports sont disponibles :
+•	Un rapport par catégorie.
+•	Un rapport sur les produits ayant un stock faible
 
-- Spécifique : L'utilisateur peut choisir de générer un rapport par catégorie ou sur les stocks faibles.
-- Mesurable : Retourner un tableau résumant les données sous forme lisible pour l'utilisateur.
-- Atteignable :L'utilisation de groupby et de conditions simples dans pandas permet de générer ces rapports.
-- Pertinent : Simplifie la gestion des inventaires permettant une analyse rapide des stocks.
-- Temporel : Génération d'un rapport CSV 
 
 
 ## Rapport sur l'utilisation des outils d'IA
