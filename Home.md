@@ -19,7 +19,11 @@ Elles sont affichés immédiatement après l'exécution de la recherche.
 
 ### Génération de rapports
 
-La génération de rapports permet à l'utilisateur d'obtenir des résumés des données sous différents formats pour une analyse rapide. Deux types de rapports sont disponibles :
+La génération de rapports permet à l'utilisateur d'obtenir des résumés des données sous différents formats pour une analyse rapide.
+
+L'utilisateur peut générer un rapport en ligne de commande (via la commande report ou l'option --report).
+
+Deux types de rapports sont disponibles :
 •	Un rapport par catégorie.
 •	Un rapport sur les produits ayant un stock faible
 
