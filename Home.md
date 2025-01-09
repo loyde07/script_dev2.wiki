@@ -26,7 +26,6 @@ L'utilisateur peut générer un rapport en ligne de commande (via la commande re
 Deux types de rapports sont disponibles :
 
 •	Un rapport par catégorie.
-
 •	Un rapport sur les produits ayant un stock faible
 
 Dans le rapport par catégorie, les données consolidées sont regroupées par la colonne "category" et une somme des quantités pour chaque catégorie est calculée et affichée sous forme de tableau lisible.
